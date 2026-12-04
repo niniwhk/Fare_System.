@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
+# Authors:Harlyn Kate B. Sales
 # Section: (write your section here)
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
